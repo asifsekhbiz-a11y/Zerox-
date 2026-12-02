@@ -1,0 +1,6 @@
+{
+  "name": "Smart Xerox Studio",
+  "description": "Privacy-first professional Xerox and A4 document printing studio with local cropping, perspective correction, physical millimetre sizing, and print-ready PDF export.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
